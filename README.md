@@ -101,8 +101,6 @@ sns.heatmap(
 
 plt.title("Correlation Matrix Heatmap")
 plt.show()
-
-
 ```
 # output:
 
@@ -120,11 +118,6 @@ plt.show()
 <img width="762" height="560" alt="Screenshot 2026-12-08 205937" src="https://github.com/user-attachments/assets/7b0228ab-2410-4b5c-a220-c2b761c30def" />
 
 
-
-
-
-
-
 # Result:
 
-    Performing Data Visualization using seaborn python library was successfully completed
+Performing Data Visualization using seaborn python library was successfully completed.
